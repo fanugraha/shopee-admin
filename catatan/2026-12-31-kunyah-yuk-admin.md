@@ -19,6 +19,12 @@ Pemilik meminta implementasi rancangan `Rancangan Website Admin Kunyah Yuk.html`
 - Lanjutan yang sudah dikerjakan: filter periode laporan + baris Total, tab daftar kirim Hari ini, pengelompokan bulan di Semua pesanan, logo toko di Supabase Storage (`store-assets`), tambah/hapus admin via service role, script `scripts/import-sheet.ts`, tes Vitest (money & ship-by). Lolos typecheck/lint/build/test.
 - Service role key ada di berkas env lokal (server saja; jangan di-commit) untuk fitur akun & script impor.
 
+## Deploy
+- Repo GitHub: `fanugraha/shopee-admin` (branch `main`, remote `origin`), commit awal sudah di-push.
+- Vercel project: `fajar-ari-ns-projects/kunyah-yuk-admin`, terhubung ke repo GitHub, production URL https://kunyah-yuk-admin.vercel.app
+- Env var Vercel (production, preview, development): URL Supabase, anon key (config), service role key (secret).
+- Login production diuji berhasil (akun pemilik awal).
+
 ## Langkah berikutnya
 - Ganti password akun pemilik / tambah fitur ubah password.
 - Kandidat lanjutan: deploy Vercel, migrasi komponen ke shadcn/ui + React Hook Form + TanStack Table bila diinginkan, struktur folder mengikuti pohon ARSITEKTUR persis.
